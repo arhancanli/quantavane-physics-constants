@@ -61,9 +61,10 @@ Results on the archived certificate (`logs/xi55_archive.log`, `logs/xi55_acheck_
     RESULT B m=5 n=5 maxratio=80841.033246180129936 at S=24431492 P=86802398578601 lambda=P/2^30=80841.033327021636069 fails=0 HOLDS
     RESULT A-check m=5 n=5 maxratio=80841.033246180144488 at S=6065061 lambda=P/2^30=80841.033327021636069 fails=0 HOLDS
     RESULT A-check m=5 n=5 maxratio=80841.033246180144488 at S=6070770 lambda=P/2^30=80841.033238095231354 fails=150 REFUSED
+    RESULT B m=5 n=5 maxratio=80841.033246180129936 at S=32066433 P=86802398483117 lambda=P/2^30=80841.033238095231354 fails=150 REFUSED
 
-The red run of B at P = 86802398483117 is the last step of `logs/xi55_archive.log`; its line is added there when it
-ends. (B's exact maximal ratio above, 80841.0332461801, already exceeds that red lambda, 80841.0332380952.)
+All four lines are as expected: both programs accept the certificate at P = 86802398578601 and both refuse it at
+P = 86802398483117. The full run ended at 15:47:56 +04:00 on 12 December 2026 (`logs/xi55_archive.log`).
 
 ## The certificate
 
