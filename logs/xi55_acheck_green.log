@@ -1,0 +1,4 @@
+START A-check green on archived xi55.bin Sat Dec 12 14:51:51 +04 2026 (foreground; the green A-check line of the archive run was missing from its log)
+RESULT A-check m=5 n=5 maxratio=80841.033246180144488 at S=6065061 lambda=P/2^30=80841.033327021636069 fails=0 HOLDS
+exit=0
+END Sat Dec 12 14:52:50 +04 2026
